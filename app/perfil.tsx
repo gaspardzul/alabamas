@@ -4,7 +4,6 @@ import Ionicons from '@expo/vector-icons/Ionicons';
 import ScreenHeader from '@/components/ScreenHeader';
 import AccountCard from '@/components/AccountCard';
 import SettingsCard from '@/components/SettingsCard';
-import DonationCard from '@/components/DonationCard';
 import links from '@/constants/links.json';
 import FriendsCard from '@/components/FriendsCard';
 import { useToast } from '@/components/Toast';
@@ -45,9 +44,6 @@ export default function SettingsScreen() {
 
         <ThemedText type="label" style={styles.sectionLabel}>Ajustes</ThemedText>
         <SettingsCard />
-
-        <ThemedText type="label" style={styles.sectionLabel}>Apoya</ThemedText>
-        <DonationCard />
 
         <ThemedText type="label" style={styles.sectionLabel}>Acerca de</ThemedText>
         <View style={[styles.card, { backgroundColor: theme.card, borderColor: theme.border }]}>
