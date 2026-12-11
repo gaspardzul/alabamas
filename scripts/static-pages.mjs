@@ -132,16 +132,6 @@ function renderAbout(base) {
 </section>
 
 <section class="card">
-  <h2>Apoya ${app}</h2>
-  <p class="body">${app} es gratuita y sin anuncios, pero su mantenimiento tiene un costo mensual. Si te ha sido de bendición, puedes apoyarla con el monto que tú elijas.</p>
-  <div class="amounts">
-    ${links.donationOptions.map((o) => `<a class="button" href="${esc(o.url)}" rel="noopener" target="_blank">${esc(o.label)}</a>`).join('\n    ')}
-    <a class="button outline" href="${esc(links.donationUrl)}" rel="noopener" target="_blank">Otro monto</a>
-  </div>
-  <p class="muted">El pago se hace en ${esc(links.donationProvider)}; ${app} no recibe ni guarda tus datos de pago.</p>
-</section>
-
-<section class="card">
   <h2>Instálala en tu teléfono</h2>
   <ul>
     <li><strong>Android (Chrome):</strong> abre ${app}, toca el menú ⋮ y elige “Instalar app”.</li>
